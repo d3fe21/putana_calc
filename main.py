@@ -110,7 +110,7 @@ def main():
             elif choice == "5":
                 run_average()
             else:
-                print("Ошибка: неверный пункт меню.")
+                print("Ошибка: неверный пункт меню 0_0.")
         except ValueError as error:
             print(f"Ошибка: {error}")
 
