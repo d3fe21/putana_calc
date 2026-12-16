@@ -1,7 +1,8 @@
 import unittest
 
 from main import (add, subtract, multiply, divide, average,
-                  parse_number, parse_numbers, format_result)
+                  parse_number, parse_numbers, format_result,
+                  get_help_text, MENU)
 
 
 class TestOperations(unittest.TestCase):
@@ -58,6 +59,18 @@ class TestFormat(unittest.TestCase):
     def test_format(self):
         self.assertEqual(format_result(5.0), "5")
         self.assertEqual(format_result(2.5), "2.5")
+
+
+class TestHelp(unittest.TestCase):
+    def test_menu_has_help_item(self):
+        self.assertIn("6. Помощь", MENU)
+
+    def test_help_describes_commands(self):
+        text = get_help_text()
+        self.assertIn("Помощь", text)
+        for word in ("Сложение", "Среднее", "Выход"):
+            with self.subTest(word=word):
+                self.assertIn(word, text)
 
 
 if __name__ == "__main__":
