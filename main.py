@@ -134,7 +134,7 @@ def main():
             elif choice == "6":
                 show_help()
             else:
-                print("Ошибка: неверный пункт меню 0_0.")
+                print("Ошибка: неверный пункт меню. Выберите пункт 0–6 (6 — Помощь).")
         except ValueError as error:
             print(f"Ошибка: {error}")
 
