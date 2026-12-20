@@ -1,0 +1,15 @@
+INFO Application started
+INFO Menu opened
+INFO Addition selected
+INFO Input accepted
+INFO Result calculated
+INFO Menu reopened
+INFO Help displayed
+INFO Application closed
+WARNING Empty input
+WARNING Unknown menu item
+WARNING Invalid number
+WARNING Empty list
+ERROR Division by zero
+ERROR Log write failed
+ERROR Settings could not be loaded

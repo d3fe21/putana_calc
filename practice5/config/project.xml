@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <name>Калькулятор-сеньор</name>
+  <version>1.0</version>
+  <developer>Filsa</developer>
+  <features>
+    <feature>сложение</feature>
+    <feature>деление</feature>
+    <feature>среднее арифметическое</feature>
+  </features>
+  <debug>false</debug>
+</project>

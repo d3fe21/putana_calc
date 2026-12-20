@@ -1,0 +1,11 @@
+HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.14.11
+Date: Sun, 20 Dec 2026 17:57:47 GMT
+Content-type: application/json
+Content-Length: 90
+Last-Modified: Sun, 20 Dec 2026 17:36:32 GMT
+
+﻿{
+  "status": "ok",
+  "message": "Учебная страница работает"
+}
